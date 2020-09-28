@@ -35,3 +35,5 @@ Demonstration of Application working -successfully deployed via Docker & runs
 URL showing Deploying photosite as a docker container:
 [ https://github.com/apurvasraj/PhotoSite/wiki/Deploying-Photo-Site-Application-as-a-Docker-Container]( https://github.com/apurvasraj/PhotoSite/wiki/Deploying-Photo-Site-Application-as-a-Docker-Container)
 
+screenshots of Photosite Application : [https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2](https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2)
+
