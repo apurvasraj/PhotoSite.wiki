@@ -16,6 +16,3 @@ Following URLs are created:
 
 2.	localhost:3000/user/photo/id – return a web page displaying all of the photos belonging to that user.
 
-![](https://github.com/apurvasraj/PhotoSite/blob/master/Screenshots/Photosite%20app/Screenshot%202020-09-25%20at%2010.35.58%20PM.png)
-
-[sample](https://github.com/apurvasraj/PhotoSite/blob/master/Raws%20-Documentation/SECTION%201-%20part1.docx)
