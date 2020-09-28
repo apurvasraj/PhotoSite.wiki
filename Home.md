@@ -16,3 +16,4 @@ Following URLs are created:
 
 2.	localhost:3000/user/photo/id – return a web page displaying all of the photos belonging to that user.
 
+URL :  https://github.com/apurvasraj/PhotoSite/wiki/Section-1:
