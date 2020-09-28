@@ -1,5 +1,4 @@
-**Section 1:**
-Intro and Purpose:
+## Section 1: Intro and Purpose
 
 This project describes the MVC (model-view-controller) based photo-sharing website using Ruby-on-Rails with SQLite database and deploying into an Amazon EC2 instance.
 The objective of this project is to get hands on experience in creating a photo-site application in Ruby on Rails, creating and using a Docker Container, deploying Ruby on Rails system into Docker Container and Docker Container to an EC2 (AWS) instance.
@@ -28,9 +27,7 @@ URL showing launch of EC2 instance: [https://github.com/apurvasraj/PhotoSite/wik
 
 Creating a Docker Image locally: [https://github.com/apurvasraj/PhotoSite/files/5295326/Create.a.Docker.Image.locally.docx](https://github.com/apurvasraj/PhotoSite/files/5295326/Create.a.Docker.Image.locally.docx)
 
-**SECTION 2**
-
-Demonstration of Application working -successfully deployed via Docker & runs
+## **SECTION 2** Demonstration of Application working -successfully deployed via Docker & runs
 
 URL showing Deploying photosite as a docker container:
 [ https://github.com/apurvasraj/PhotoSite/wiki/Deploying-Photo-Site-Application-as-a-Docker-Container]( https://github.com/apurvasraj/PhotoSite/wiki/Deploying-Photo-Site-Application-as-a-Docker-Container)
@@ -40,11 +37,9 @@ screenshots of Photosite Application : [https://github.com/apurvasraj/PhotoSite/
 showing the usage inside the Amazon AWS console:
 [https://github.com/apurvasraj/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk](https://github.com/apurvasraj/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk)
 
-**SECTION 3**
+## **SECTION 3** : Project is working successfully
 
-Project is working successfully
-
-SECTION 4:
+## SECTION 4: YouTube URL
 
 1) show setup of EC2 instance with Ruby on Rails
 
@@ -59,9 +54,7 @@ URL to AWS console where deploy EC2 instance:
 
 4) Browser bringing up PhotoSite 2 urls now deployed on AWS and working : [https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2](https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2)
 
-SECTION 5 and 6
-
-Special ISSUE 1 and Special ISSUE 2
+## SECTION 5 and 6: Special ISSUE 1 and Special ISSUE 2
 
 URL showing solution: [https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2](https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2)
 
