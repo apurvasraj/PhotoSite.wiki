@@ -19,11 +19,9 @@ Step 2:
 
 
 Step 3:
-![](https://user-images.githubusercontent.com/71725293/94477493-d6726a00-0186-11eb-8441-32ea64f29545.png)
-
-
-
 ![](https://user-images.githubusercontent.com/71725293/94477498-d7a39700-0186-11eb-9be8-278fc2037f7e.png)
+
+
 Step 4:
 ![](https://user-images.githubusercontent.com/71725293/94477485-d3777980-0186-11eb-8d8f-eedd537bac58.png)
 
