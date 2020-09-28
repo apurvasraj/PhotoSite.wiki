@@ -21,4 +21,7 @@ Following URLs are created:
 
 
 URL to YouTube Video (that features going over how you created your EC2 configured instance):
+
+
+
 URL showing launch of EC2 instance: [https://github.com/apurvasraj/PhotoSite/wiki/Launching-an-EC2-instance](https://github.com/apurvasraj/PhotoSite/wiki/Launching-an-EC2-instance)
