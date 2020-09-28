@@ -46,8 +46,26 @@ Project is working successfully
 
 SECTION 4:
 
+1) show setup of EC2 instance with Ruby on Rails
+
 YouTube URL:
+2) show setup of EC2 instance with PhotoSite files on S3
+
 URL showing Setup of EC2 instance with PhotoSite files on S3: [https://github.com/apurvasraj/PhotoSite/wiki/Setup-of-EC2-instance-with-PhotoSite-files-on-S3](https://github.com/apurvasraj/PhotoSite/wiki/Setup-of-EC2-instance-with-PhotoSite-files-on-S3)
+
+3) show AWS console where deploy EC2 instance
+URL to AWS console where deploy EC2 instance:
+[https://github.com/apurvasraj/PhotoSite/wiki/Launching-an-EC2-instance](https://github.com/apurvasraj/PhotoSite/wiki/Launching-an-EC2-instance)
+
+4) Browser bringing up PhotoSite 2 urls now deployed on AWS and working : [https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2](https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2)
+
+SECTION 5 and 6
+
+Special ISSUE 1 and Special ISSUE 2
+
+URL showing solution: [https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2](https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2)
+
+THANK YOU
 
 
 
