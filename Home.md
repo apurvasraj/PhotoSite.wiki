@@ -17,3 +17,8 @@ Following URLs are created:
 2.	localhost:3000/user/photo/id – return a web page displaying all of the photos belonging to that user.
 
 [ https://github.com/apurvasraj/PhotoSite/wiki/Section-1:]( https://github.com/apurvasraj/PhotoSite/wiki/Section-1:)
+
+
+
+URL to YouTube Video (that features going over how you created your EC2 configured instance):
+URL showing launch of EC2 instance: [https://github.com/apurvasraj/PhotoSite/wiki/Launching-an-EC2-instance](https://github.com/apurvasraj/PhotoSite/wiki/Launching-an-EC2-instance)
