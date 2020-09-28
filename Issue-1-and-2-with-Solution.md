@@ -3,7 +3,8 @@ When an instance stops, there is a loss of data where we have to create instance
 
 ![](https://user-images.githubusercontent.com/71725293/94476760-bee6b180-0185-11eb-8d08-57021fb206a4.png)
 
-![]("https://user-images.githubusercontent.com/71725293/94479247-5e597380-0189-11eb-95c5-8e9996f8ffa3.png")
+
+1[](https://user-images.githubusercontent.com/71725293/94479247-5e597380-0189-11eb-95c5-8e9996f8ffa3.png)
 
 
 
