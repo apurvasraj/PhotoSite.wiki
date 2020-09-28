@@ -11,6 +11,18 @@ Solution for Issue 2: what happens when you reboot an instance and what can you 
 When we reboot an instance, the IP address changes. So create an Elastic IP.
 
 Step 1: Click on Elastic IPs
+![](https://user-images.githubusercontent.com/71725293/94477498-d7a39700-0186-11eb-9be8-278fc2037f7e.png)
 
+Step 2:
+![](https://user-images.githubusercontent.com/71725293/94477496-d70b0080-0186-11eb-95f0-a23a863afba8.png)
+
+
+Step 3:
+![](https://user-images.githubusercontent.com/71725293/94477493-d6726a00-0186-11eb-8441-32ea64f29545.png)
+
+
+
+
+Step 4:
 ![](https://user-images.githubusercontent.com/71725293/94477485-d3777980-0186-11eb-8d8f-eedd537bac58.png)
 
