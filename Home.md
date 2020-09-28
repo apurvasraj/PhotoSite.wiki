@@ -18,4 +18,4 @@ Following URLs are created:
 
 ![](https://github.com/apurvasraj/PhotoSite/blob/master/Screenshots/Photosite%20app/Screenshot%202020-09-25%20at%2010.35.58%20PM.png)
 
-![](https://github.com/apurvasraj/PhotoSite/blob/master/Raws%20-Documentation/SECTION%201-%20part1.docx)
+[sample](https://github.com/apurvasraj/PhotoSite/blob/master/Raws%20-Documentation/SECTION%201-%20part1.docx)
