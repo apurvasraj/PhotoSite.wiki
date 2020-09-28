@@ -21,3 +21,12 @@ localhost:3000/user/index
 
 Displays user list (6 users)
 ![](https://github.com/apurvasraj/PhotoSite/blob/master/Screenshots/Photosite%20app/Screenshot%202020-09-25%20at%2010.35.58%20PM.png)
+
+localhost:3000/user/photo/id
+
+Displaying all of the photos belonging to that user with comments.
+![](https://github.com/apurvasraj/PhotoSite/blob/master/Screenshots/Photosite%20app/Screenshot%202020-09-25%20at%2010.36.05%20PM.png)
+![](https://github.com/apurvasraj/PhotoSite/blob/master/Screenshots/Photosite%20app/Screenshot%202020-09-25%20at%2010.36.15%20PM.png)
+![](https://github.com/apurvasraj/PhotoSite/blob/master/Screenshots/Photosite%20app/Screenshot%202020-09-25%20at%2010.36.24%20PM.png)
+![](https://github.com/apurvasraj/PhotoSite/blob/master/Screenshots/Photosite%20app/Screenshot%202020-09-25%20at%2010.36.31%20PM.png)
+![](https://github.com/apurvasraj/PhotoSite/blob/master/Screenshots/Photosite%20app/Screenshot%202020-09-25%20at%2010.36.47%20PM.png)
