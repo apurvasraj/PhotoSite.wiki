@@ -1,4 +1,4 @@
-Section 1:
+**Section 1:**
 Intro and Purpose:
 
 This project describes the MVC (model-view-controller) based photo-sharing website using Ruby-on-Rails with SQLite database and deploying into an Amazon EC2 instance.
