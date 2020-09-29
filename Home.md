@@ -19,7 +19,7 @@ Following URLs are created:
 
 
 
-URL to YouTube Video (that features going over how you created your EC2 configured instance):
+URL to YouTube Video (that features going over how you created your EC2 configured instance): [https://www.youtube.com/watch?v=DcmaGCCc6V8](https://www.youtube.com/watch?v=DcmaGCCc6V8)
 
 
 
