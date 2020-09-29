@@ -32,12 +32,14 @@ Creating a Docker Image locally: [https://github.com/apurvasraj/PhotoSite/files/
 URL showing Deploying photosite as a docker container:
 [ https://github.com/apurvasraj/PhotoSite/wiki/Deploying-Photo-Site-Application-as-a-Docker-Container]( https://github.com/apurvasraj/PhotoSite/wiki/Deploying-Photo-Site-Application-as-a-Docker-Container)
 
-screenshots of Photosite Application : [https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2](https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2)
+Screenshots of Photosite Application : [https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2](https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2)
 
-showing the usage inside the Amazon AWS console:
+Showing the usage inside the Amazon AWS console:
 [https://github.com/apurvasraj/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk](https://github.com/apurvasraj/PhotoSite/wiki/Usage-inside-the-Amazon-AWS-console-and-Discussing-EC2-Versus-Elastic-BeanStalk)
 
-## **SECTION 3** : Project is working successfully
+## **SECTION 3** : 
+
+Project is working successfully
 
 ## SECTION 4: YouTube URL
 [https://www.youtube.com/watch?v=9x0k9JO5Qko](https://www.youtube.com/watch?v=9x0k9JO5Qko)
@@ -58,7 +60,7 @@ Youtube video covers all the below points
 
 ## SECTION 5 and 6: Special ISSUE 1 and Special ISSUE 2
 
-URL showing solution: [https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2](https://github.com/apurvasraj/PhotoSite/wiki/Photosite-Application-screenshots-from-EC2)
+URL showing solution: [https://github.com/apurvasraj/PhotoSite/wiki/Issue-1-and-2-with-Solution](https://github.com/apurvasraj/PhotoSite/wiki/Issue-1-and-2-with-Solution)
 
 THANK YOU
 
