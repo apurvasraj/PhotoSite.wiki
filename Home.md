@@ -44,7 +44,8 @@ Showing the usage inside the Amazon AWS console:
 Project is working successfully
 
 ## SECTION 4: YouTube URL
-[https://www.youtube.com/watch?v=9x0k9JO5Qko](https://www.youtube.com/watch?v=9x0k9JO5Qko)
+
+This **[https://www.youtube.com/watch?v=9x0k9JO5Qko](https://www.youtube.com/watch?v=9x0k9JO5Qko)** Youtube video covers all the below points :
 
 Youtube video covers all the below points
 
