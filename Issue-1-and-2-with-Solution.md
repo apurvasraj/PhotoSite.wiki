@@ -6,6 +6,11 @@ When an instance stops, there is a loss of data where we have to create instance
 
 ![](https://user-images.githubusercontent.com/71725293/94479247-5e597380-0189-11eb-95c5-8e9996f8ffa3.png)
 
+![](https://user-images.githubusercontent.com/71725293/94522646-d0ab7180-01e4-11eb-8f12-14e4839715b6.png")
+![](https://user-images.githubusercontent.com/71725293/94522676-dc973380-01e4-11eb-91ac-01e9d96fa4e0.png")
+![](https://user-images.githubusercontent.com/71725293/94522708-eb7de600-01e4-11eb-8367-ad25f1f0313a.png")
+
+
 
 
 
