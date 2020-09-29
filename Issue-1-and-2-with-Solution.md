@@ -1,4 +1,4 @@
-Solution for Issue 1: “what happens when an instance stops running?"
+**Solution for Issue 1:** “what happens when an instance stops running?"
 When an instance stops, there is a loss of data where we have to create instances again. To prevent re-setup, We can create the image and can be viewed under AMI.
 
 ![](https://user-images.githubusercontent.com/71725293/94476760-bee6b180-0185-11eb-8d08-57021fb206a4.png)
@@ -6,18 +6,19 @@ When an instance stops, there is a loss of data where we have to create instance
 
 ![](https://user-images.githubusercontent.com/71725293/94479247-5e597380-0189-11eb-95c5-8e9996f8ffa3.png)
 
-![](https://user-images.githubusercontent.com/71725293/94522646-d0ab7180-01e4-11eb-8f12-14e4839715b6.png)
+![](https://user-images.githubusercontent.com/71725293/94522708-eb7de600-01e4-11eb-8367-ad25f1f0313a.png)
 
 ![](https://user-images.githubusercontent.com/71725293/94522676-dc973380-01e4-11eb-91ac-01e9d96fa4e0.png)
 
-![](https://user-images.githubusercontent.com/71725293/94522708-eb7de600-01e4-11eb-8367-ad25f1f0313a.png)
+
+![](https://user-images.githubusercontent.com/71725293/94522646-d0ab7180-01e4-11eb-8f12-14e4839715b6.png)
 
 
 
 
 
 
-Solution for Issue 2: what happens when you reboot an instance and what can you do?"
+**Solution for Issue 2:** what happens when you reboot an instance and what can you do?"
 
 When we reboot an instance, the IP address changes. So create an Elastic IP.
 
