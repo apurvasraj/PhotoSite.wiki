@@ -13,6 +13,9 @@ When an instance stops, there is a loss of data where we have to create instance
 
 ![](https://user-images.githubusercontent.com/71725293/94522646-d0ab7180-01e4-11eb-8f12-14e4839715b6.png)
 
+Next We can use the AWS Command Line Interface (AWS CLI) to run a VM Import/Export job. Then, a copy of server is created as an Amazon Machine Image (AMI) and uploaded to an Amazon Simple Storage Service (Amazon S3) bucket. You can launch the AMI as an EC2 instance.Before importing a VM, we need to prepare your AWS environment by creating a service account with appropriate permissions, and must prepare our locally hosted VM so that it will be accessible once it is imported into AWS.Install the AWS CLI on an on-premises client and configure it with the AWS credentials generated for the VM import user.
+
+Create a new S3 bucket in the same AWS Region of EC2 instance and create an IAM role with trust-policy.json. Replace disk-image-file-bucket with your S3 bucket name. Then Upload the image to the S3 bucket. Now run the AWS CLI command import-image. Finally the image will be imported as an AMI, then we should launch the instance from an AMI with choosing instance type and configuring it.
 
 
 
