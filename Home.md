@@ -27,6 +27,7 @@ URL showing launch of EC2 instance: [https://github.com/apurvasraj/PhotoSite/wik
 
 Creating a Docker Image locally: [https://github.com/apurvasraj/PhotoSite/files/5295326/Create.a.Docker.Image.locally.docx](https://github.com/apurvasraj/PhotoSite/files/5295326/Create.a.Docker.Image.locally.docx)
 Youtube link for local docker creation : [https://www.youtube.com/watch?v=WziUUjFGtwo&t=4s](https://www.youtube.com/watch?v=WziUUjFGtwo&t=4s)
+Dockerize Photosite Application: [https://github.com/apurvasraj/PhotoSite/wiki/Dockerize-Photosite-Application:](https://github.com/apurvasraj/PhotoSite/wiki/Dockerize-Photosite-Application:)
 
 ## **SECTION 2** Demonstration of Application working -successfully deployed via Docker & runs
 
